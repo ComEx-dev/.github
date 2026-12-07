@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: IT Helpdesk - raise for any app project
+    url: https://github.com/ComEx-dev/tracker/issues/new?template=helpdesk.yml
+    about: Manual/helpdesk intake; routes the issue into the chosen app repo and board.
+  - name: Application Issue Tracker board
+    url: https://github.com/orgs/ComEx-dev/projects/1
+    about: All app issues across every ComEx app.
