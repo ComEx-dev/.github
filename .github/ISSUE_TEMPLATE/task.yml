@@ -17,6 +17,7 @@ body:
         - OB - Own Brand
         - MA - Medical Affairs
         - TGTS
+        - T&CO
     validations:
       required: true
   - type: input
